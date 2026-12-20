@@ -17,7 +17,7 @@ public class CustomerServiceImpl implements CustomerService {
     }
 
     @Override
-    public boolean updateCustomer(Integer id) {
+    public boolean updateCustomer(CustomerDto customerDto) {
         return false;
     }
 
